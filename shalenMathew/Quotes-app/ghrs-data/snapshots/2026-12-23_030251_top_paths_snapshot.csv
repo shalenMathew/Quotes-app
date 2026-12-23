@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/shalenMathew/Quotes-app,22,17
+/shalenMathew/Quotes-app/releases,16,13
+/shalenMathew/Quotes-app/releases/tag/v6.2,6,5
+/shalenMathew/Quotes-app/discussions,2,2
+/shalenMathew/Quotes-app/actions/workflows/main_workflow.yml,1,1
+/shalenMathew/Quotes-app/blob/master/app/src/main/java/com/shalenmathew/quotesapp/domain/model/BackupData.kt,1,1
+/shalenMathew/Quotes-app/blob/master/app/src/main/java/com/shalenmathew/quotesapp/domain/model/CustomQuote.kt,1,1
+/shalenMathew/Quotes-app/blob/master/app/src/main/java/com/shalenmathew/quotesapp/domain/model/Quote.kt,1,1
+/shalenMathew/Quotes-app/blob/master/app/src/main/java/com/shalenmathew/quotesapp/presentation/screens/settings_screen/backup/BackupScreen.kt,1,1
+/shalenMathew/Quotes-app/blob/master/app/src/main/java/com/shalenmathew/quotesapp/presentation/viewmodel/BackupDataViewModel.kt,1,1
